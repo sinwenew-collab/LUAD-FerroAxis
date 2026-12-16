@@ -1,0 +1,8 @@
+branch_centroid_key,Axis,FDS_High_k2,FDS_Low_k2,FE1_Fortified,FE2_Vulnerable,FE3_Quiescent
+BR_SystemXc_GSH_GPX4,Defense,1.22487,-0.50093,1.39805,-0.38673,-0.48352
+BR_FSP1_CoQ10_BH4,Defense,0.84302,-0.34477,0.91566,-0.22531,-0.34149
+BR_NRF2_Redox_Detox,Defense,1.25462,-0.51309,1.52138,-0.29574,-0.63711
+BR_IronSeq_MUFA_Shield,Defense,0.91288,-0.37333,0.90544,0.19633,-0.70932
+BR_PUFA_Peroxidation,Vulnerability,-0.20019,0.08187,-0.38773,0.76249,-0.44691
+BR_Iron_Ferritinophagy,Vulnerability,0.37507,-0.15339,0.20922,0.56166,-0.6217
+BR_Glutaminolysis_Sensitizer,Vulnerability,0.58764,-0.24032,0.60735,-0.10107,-0.26941

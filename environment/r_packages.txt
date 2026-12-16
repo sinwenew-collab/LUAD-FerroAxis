@@ -1,0 +1,13 @@
+# R 4.5 statistical, survival, GSEA, and CellChat packages
+survival
+survminer
+DESeq2
+limma
+fgsea
+msigdbr
+CellChat
+Seurat
+dplyr
+tidyr
+readr
+ggplot2

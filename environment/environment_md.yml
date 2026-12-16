@@ -1,0 +1,19 @@
+name: luad_md
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - rdkit>=2024.03
+  - openmm>=8.1
+  - openff-toolkit>=0.16
+  - parmed>=4.2
+  - mdanalysis>=2.7
+  - mdtraj>=1.10
+  - meeko>=0.5
+  - vina>=1.2.7
+  - ambertools>=23.6
+  - scipy
+  - pandas
+  - numpy
+  - matplotlib
+# Explicit-membrane trajectories were executed with GROMACS 2025.1 (CUDA GPU build)

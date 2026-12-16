@@ -1,0 +1,34 @@
+# Raw public datasets (download via official repositories listed in README)
+data/
+results/
+figures/
+*.h5ad
+*.rds
+*.RData
+*.tsv.gz
+*.csv.gz
+*.tar.gz
+*.zip
+
+# Large GROMACS MD trajectories & checkpoints
+*.xtc
+*.trr
+*.edr
+*.tpr
+*.cpt
+*.log
+\#*#
+
+# Python / R / OS caches
+__pycache__/
+*.pyc
+.Rhistory
+.RData
+.Rproj.user/
+.DS_Store
+Thumbs.db
+
+# Unpublished manuscript drafts
+*.docx
+*.pdf
+*.tif
